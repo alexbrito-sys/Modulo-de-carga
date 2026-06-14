@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Instituto Vida Nueva Control</title>
+    <link rel="stylesheet" href="style.css?v=3">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="sidebar">
+        <div class="logo">
+            <h2>Vida Nueva</h2>
+            <p>Panel Administrativo</p>
+        </div>
+        <nav>
+            <button onclick="switchTab('estudiantes')" id="btn-estudiantes" class="active">Estudiantes</button>
+            <button onclick="switchTab('profesores')" id="btn-profesores">Profesores</button>
+            <button onclick="switchTab('cursos')" id="btn-cursos">Cursos</button>
+            <button onclick="switchTab('archivos')" id="btn-archivos">📁 Archivos Digitales</button>
+        </nav>
+    </div>
+
+    <main class="content">
+        <h1 id="title">Gestión de ESTUDIANTES</h1>
+        
+        <div class="card">
+            <h3>Registrar Nuevo</h3>
+            <form id="data-form" enctype="multipart/form-data">
+                <div id="inputs-container" class="inputs-group"></div>
+                <button type="submit" class="btn-save">Guardar Registro</button>
+            </form>
+        </div>
+
+        <div class="card table-card">
+            <div class="card-header-flex">
+                <h3>Registros en Sistema</h3>
+                <button type="button" class="btn-pdf" onclick="descargarPDF()">📄 Exportar a PDF</button>
+            </div>
+            
+            <table id="main-table">
+                <thead><tr id="th-container"></tr></thead>
+                <tbody id="tb-container"></tbody>
+            </table>
+        </div>
+    </main>
+
+    <script src="script.js?v=3"></script>
+</body>
+</html>
